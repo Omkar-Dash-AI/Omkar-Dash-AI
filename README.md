@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="ChatGPT Image Aug 18, 2025, 02_10_02 PM.png" alt="Omkar Dash Banner" width="60%" />
+</p>
+
 <!-- ========= 🔥 BANNER (Upload your GIF to: assets/omkar-banner.gif) ========= -->
 <p align="center">
   <img src="assets/omkar-banner.gif" alt="Omkar Dash Banner" width="100%" />
