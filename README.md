@@ -29,11 +29,12 @@
   <a href="mailto:dashomkar96@gmail.com?subject=Hello%20Omkar!&body=Hi%20Omkar%2C%20I%20found%20your%20GitHub%20profile%20and..." target="_blank">
     <img alt="Email" height="32" src="https://img.shields.io/badge/Email-dashomkar96%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <!-- Portfolio (optional, replace # with your site) -->
-  <a href="#" target="_blank">
+  <!-- Portfolio -->
+  <a href="https://3d-portfolio-one-eta.vercel.app/#about" target="_blank">
     <img alt="Portfolio" height="32" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
 </p>
+
 
 <!-- Small meta row -->
 <p align="center">
